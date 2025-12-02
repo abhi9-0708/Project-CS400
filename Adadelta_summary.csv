@@ -1,0 +1,2 @@
+optimizer,train_loss,val_loss,test_loss,train_acc,val_acc,test_acc,time_sec
+Adadelta,1.431353303337097,1.3446022724151612,1.32398340549469,49.45666666666666,52.53,53.53,2509.431805372238

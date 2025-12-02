@@ -1,0 +1,2 @@
+optimizer,train_loss,val_loss,test_loss,train_acc,val_acc,test_acc,time_sec
+RMSprop,0.8089670415242513,0.7601951581954957,0.7353771370887756,73.29,74.97,75.48,1393.1386425495148
